@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="See Raahi ride fares and rental prices in cities across Pakistan." />
+    <title>Simple, fixed pricing | Raahi</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-white font-sans text-[#14243d] antialiased">
+    <header class="sticky top-0 z-30 border-b border-[#e7e9ef] bg-white">
+      <div class="mx-auto flex h-[82px] max-w-[1800px] items-center justify-between gap-5 px-5 lg:h-[104px] lg:px-12">
+        <a href="index.html" class="flex shrink-0 items-center gap-3" aria-label="Raahi home">
+          <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#f4ad19] lg:h-14 lg:w-14">
+            <svg class="h-7 w-7 text-[#14243d] lg:h-8 lg:w-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M10 7h8.5a4.5 4.5 0 0 1 0 9H13a4.5 4.5 0 0 0 0 9h9M10 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm16 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="text-2xl font-extrabold tracking-[-.05em] lg:text-4xl">Raahi</span>
+        </a>
+        <nav class="hidden items-center gap-1 text-base font-semibold text-[#303b4b] lg:flex xl:gap-2 xl:text-lg" aria-label="Main navigation">
+          <a class="rounded-lg px-4 py-3 hover:bg-[#f3f7fa]" href="rides.html">Rides</a>
+          <a class="rounded-lg px-4 py-3 hover:bg-[#f3f7fa]" href="rentacar.html">Rent a Car</a>
+          <a class="rounded-lg bg-[#f3f7fa] px-4 py-3 text-[#14243d]" href="pricing.html" aria-current="page">Pricing</a>
+          <a class="rounded-lg px-4 py-3 whitespace-nowrap hover:bg-[#f3f7fa]" href="becomeacaptain.html">Become a Captain</a>
+          <a class="rounded-lg px-4 py-3 hover:bg-[#f3f7fa]" href="about.html">About</a>
+          <a class="rounded-lg px-4 py-3 hover:bg-[#f3f7fa]" href="contact.html">Contact</a>
+        </nav>
+        <div class="hidden shrink-0 items-center gap-5 text-base font-bold md:flex lg:gap-8 xl:text-lg">
+          <a class="hover:text-[#b77b0b]" href="login.html">Log in</a>
+          <a class="rounded-xl bg-[#f3aa16] px-5 py-3 text-[#17243b] transition hover:bg-[#e69b00] lg:px-8 lg:py-4" href="signup.html">Sign up</a>
+        </div>
+        <details class="relative lg:hidden">
+          <summary class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-full border border-[#e7e9ef] text-xl" aria-label="Open navigation menu">☰</summary>
+          <nav class="absolute right-0 top-14 z-30 w-64 rounded-2xl border border-[#e7e9ef] bg-white p-3 shadow-xl" aria-label="Mobile navigation">
+            <div class="grid gap-1 text-sm font-semibold">
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f3f7fa]" href="rides.html">Rides</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f3f7fa]" href="rentacar.html">Rent a Car</a>
+              <a class="rounded-lg bg-[#f3f7fa] px-3 py-2.5" href="pricing.html" aria-current="page">Pricing</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f3f7fa]" href="becomeacaptain.html">Become a Captain</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f3f7fa]" href="about.html">About</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f3f7fa]" href="contact.html">Contact</a>
+              <div class="mt-2 flex gap-2 border-t border-[#e7e9ef] pt-3">
+                <a class="flex-1 rounded-xl border border-[#e7e9ef] py-2.5 text-center" href="login.html">Log in</a>
+                <a class="flex-1 rounded-xl bg-[#f3aa16] py-2.5 text-center" href="signup.html">Sign up</a>
+              </div>
+            </div>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <section class="border-b border-[#e7edf2] bg-[#f0f6fb]">
+        <div class="mx-auto max-w-[1800px] px-5 py-14 md:py-16 lg:min-h-[282px] lg:px-12 lg:pb-20 lg:pt-2">
+          <h1 class="text-5xl font-extrabold leading-tight tracking-[-.045em] md:text-6xl lg:text-[88px]">Simple, fixed pricing</h1>
+          <p class="mt-5 text-base leading-7 text-[#6b7787] md:text-xl lg:mt-7 lg:text-[27px]">Clear fares, no surprises. See rates for rides and rentals in your city.</p>
+        </div>
+      </section>
+
+      <section id="ride-fares" class="mx-auto max-w-[1800px] px-5 pb-16 pt-16 md:px-8 md:pb-20 lg:px-12 lg:pb-24 lg:pt-28">
+        <nav class="mb-16 flex flex-wrap gap-3" aria-label="Select a city">
+          <a class="rounded-full border border-[#e4e6ed] px-6 py-4 text-base font-semibold text-[#687589] transition hover:border-[#f3aa16]" href="#ride-fares">Karachi</a>
+          <a class="rounded-full border border-[#f3aa16] bg-[#f3aa16] px-6 py-4 text-base font-bold text-[#14243d]" href="#ride-fares" aria-current="location">Lahore</a>
+          <a class="rounded-full border border-[#e4e6ed] px-6 py-4 text-base font-semibold text-[#687589] transition hover:border-[#f3aa16]" href="#ride-fares">Islamabad</a>
+          <a class="rounded-full border border-[#e4e6ed] px-6 py-4 text-base font-semibold text-[#687589] transition hover:border-[#f3aa16]" href="#ride-fares">Rawalpindi</a>
+          <a class="rounded-full border border-[#e4e6ed] px-6 py-4 text-base font-semibold text-[#687589] transition hover:border-[#f3aa16]" href="#ride-fares">Faisalabad</a>
+          <a class="rounded-full border border-[#e4e6ed] px-6 py-4 text-base font-semibold text-[#687589] transition hover:border-[#f3aa16]" href="#ride-fares">Multan</a>
+        </nav>
+        <h2 class="mb-10 text-4xl font-extrabold leading-tight tracking-[-.035em] md:text-5xl lg:text-[60px]">Ride fares in Lahore</h2>
+        <div class="grid items-start gap-8 xl:grid-cols-[minmax(0,1.9fr)_minmax(390px,.9fr)] xl:gap-9">
+          <div class="overflow-x-auto rounded-[24px] border border-[#e2e6ed]">
+            <table class="w-full min-w-[700px] border-collapse text-left text-base md:text-lg">
+              <thead class="bg-[#f5f6f9] text-sm font-bold uppercase tracking-wide text-[#66748a]">
+                <tr><th class="px-7 py-6">Ride</th><th class="px-6 py-6">Base fare</th><th class="px-6 py-6">Per km</th><th class="px-6 py-6">Per min</th><th class="px-6 py-6">Minimum</th></tr>
+              </thead>
+              <tbody class="divide-y divide-[#e2e6ed]">
+                <tr><th scope="row" class="px-7 py-7 font-bold">Bike</th><td class="px-6 py-7">Rs. 60</td><td class="px-6 py-7">Rs. 18</td><td class="px-6 py-7">Rs. 4</td><td class="px-6 py-7">Rs. 100</td></tr>
+                <tr><th scope="row" class="px-7 py-7 font-bold">Car</th><td class="px-6 py-7">Rs. 150</td><td class="px-6 py-7">Rs. 29</td><td class="px-6 py-7">Rs. 5</td><td class="px-6 py-7">Rs. 150</td></tr>
+                <tr><th scope="row" class="px-7 py-7 font-bold">AC Car</th><td class="px-6 py-7">Rs. 220</td><td class="px-6 py-7">Rs. 40</td><td class="px-6 py-7">Rs. 6</td><td class="px-6 py-7">Rs. 200</td></tr>
+                <tr><th scope="row" class="px-7 py-7 font-bold">Rickshaw</th><td class="px-6 py-7">Rs. 100</td><td class="px-6 py-7">Rs. 51</td><td class="px-6 py-7">Rs. 7</td><td class="px-6 py-7">Rs. 250</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <form class="rounded-[24px] bg-[#10213d] p-7 text-white md:p-9" aria-label="Estimate your fare">
+            <h3 class="text-2xl font-bold">Estimate your fare</h3>
+            <label class="mt-7 block text-base font-semibold text-white/75" for="pickup">Pickup</label>
+            <input id="pickup" name="pickup" class="mt-3 w-full rounded-xl border border-white/10 bg-white px-5 py-5 text-base text-[#17243b] outline-none placeholder:text-[#8994a4] focus:ring-2 focus:ring-[#f3aa16]" placeholder="Gulberg, Lahore" />
+            <label class="mt-6 block text-base font-semibold text-white/75" for="dropoff">Drop-off</label>
+            <input id="dropoff" name="dropoff" class="mt-3 w-full rounded-xl border border-white/10 bg-white px-5 py-5 text-base text-[#17243b] outline-none placeholder:text-[#8994a4] focus:ring-2 focus:ring-[#f3aa16]" placeholder="DHA Phase 5" />
+            <button type="button" class="mt-6 w-full rounded-xl bg-[#10213d] py-4 text-base font-bold transition hover:bg-[#1c3455]">Estimate fare</button>
+            <div class="mt-4 rounded-2xl bg-[#203451] p-6">
+              <p class="text-sm text-white/60">Estimated fare</p>
+              <p class="mt-1 text-3xl font-extrabold text-[#f3aa16]">Rs. 420–480</p>
+              <p class="mt-2 text-sm text-white/60">12 km · about 25 min</p>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="bg-[#f5f7fa]">
+        <div class="mx-auto max-w-[1800px] px-5 py-16 md:px-8 md:py-20 lg:px-12 lg:py-24">
+          <h2 class="mb-10 text-4xl font-extrabold tracking-[-.035em] md:text-5xl lg:text-[60px]">Rental prices</h2>
+          <div class="overflow-x-auto rounded-[24px] border border-[#e2e6ed] bg-white">
+            <table class="w-full min-w-[720px] border-collapse text-left text-base md:text-lg">
+              <thead class="bg-[#f5f6f9] text-sm font-bold uppercase tracking-wide text-[#66748a]">
+                <tr><th class="px-7 py-6">Car type</th><th class="px-7 py-6">Self-drive / day</th><th class="px-7 py-6">With driver / day</th><th class="px-7 py-6">Per week</th></tr>
+              </thead>
+              <tbody class="divide-y divide-[#e2e6ed]">
+                <tr><th scope="row" class="px-7 py-7 font-bold">Hatchback</th><td class="px-7 py-7">Rs. 4,500</td><td class="px-7 py-7">Rs. 6,000</td><td class="px-7 py-7">Rs. 28,000</td></tr>
+                <tr><th scope="row" class="px-7 py-7 font-bold">Sedan</th><td class="px-7 py-7">Rs. 8,500</td><td class="px-7 py-7">Rs. 10,500</td><td class="px-7 py-7">Rs. 52,000</td></tr>
+                <tr><th scope="row" class="px-7 py-7 font-bold">SUV</th><td class="px-7 py-7">Rs. 18,000</td><td class="px-7 py-7">Rs. 21,000</td><td class="px-7 py-7">Rs. 110,000</td></tr>
+                <tr><th scope="row" class="px-7 py-7 font-bold">Van</th><td class="px-7 py-7">Rs. 20,000</td><td class="px-7 py-7">Rs. 23,500</td><td class="px-7 py-7">Rs. 125,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-[1800px] px-5 py-16 md:px-8 md:py-20 lg:px-12 lg:py-24">
+        <p class="text-sm font-bold tracking-[.18em] text-[#c48a11]">GROWING EVERY MONTH</p>
+        <h2 class="mt-3 text-4xl font-extrabold tracking-[-.035em] md:text-5xl lg:text-[60px]">Coverage across Pakistan</h2>
+        <div class="mt-12 grid gap-8 lg:grid-cols-[minmax(0,1.9fr)_minmax(380px,.9fr)] lg:gap-12">
+          <div class="relative flex min-h-[360px] items-center justify-center overflow-hidden rounded-[28px] bg-[#eaf2fc] md:min-h-[480px]" role="img" aria-label="Map showing Raahi service coverage across Pakistan">
+            <svg class="h-48 w-48 text-[#9eb2d0] md:h-56 md:w-56" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+              <path d="M23 39 61 24l42 15 43-15v116l-43 15-42-15-38 15V39Z" stroke="currentColor" stroke-width="9" stroke-linejoin="round" />
+              <path d="M61 24v116m42-101v116" stroke="currentColor" stroke-width="9" stroke-linecap="round" />
+            </svg>
+            <span class="absolute left-[35%] top-[34%] text-[#d71935]" aria-hidden="true"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="2.2" /><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2.2" /></svg></span>
+            <span class="absolute left-[63%] top-[24%] text-[#d71935]" aria-hidden="true"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="2.2" /><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2.2" /></svg></span>
+            <span class="absolute left-[52%] top-[63%] text-[#d71935]" aria-hidden="true"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" stroke="currentColor" stroke-width="2.2" /><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2.2" /></svg></span>
+            <p class="absolute bottom-5 text-xs text-[#8a9db7]">Pakistan service map</p>
+          </div>
+          <ul class="divide-y divide-[#e4e8ee]">
+            <li class="flex items-center justify-between gap-4 py-4"><div><h3 class="font-bold">Karachi</h3><p class="mt-1 text-sm text-[#8a95a3]">1200+ captains</p></div><span class="rounded-full bg-[#dcfce7] px-3 py-1.5 text-xs font-bold text-[#16803d]">Live</span></li>
+            <li class="flex items-center justify-between gap-4 py-4"><div><h3 class="font-bold">Lahore</h3><p class="mt-1 text-sm text-[#8a95a3]">1110+ captains</p></div><span class="rounded-full bg-[#dcfce7] px-3 py-1.5 text-xs font-bold text-[#16803d]">Live</span></li>
+            <li class="flex items-center justify-between gap-4 py-4"><div><h3 class="font-bold">Islamabad</h3><p class="mt-1 text-sm text-[#8a95a3]">1020+ captains</p></div><span class="rounded-full bg-[#dcfce7] px-3 py-1.5 text-xs font-bold text-[#16803d]">Live</span></li>
+            <li class="flex items-center justify-between gap-4 py-4"><div><h3 class="font-bold">Rawalpindi</h3><p class="mt-1 text-sm text-[#8a95a3]">930+ captains</p></div><span class="rounded-full bg-[#dcfce7] px-3 py-1.5 text-xs font-bold text-[#16803d]">Live</span></li>
+            <li class="flex items-center justify-between gap-4 py-4"><div><h3 class="font-bold">Faisalabad</h3><p class="mt-1 text-sm text-[#8a95a3]">840+ captains</p></div><span class="rounded-full bg-[#dcfce7] px-3 py-1.5 text-xs font-bold text-[#16803d]">Live</span></li>
+            <li class="flex items-center justify-between gap-4 py-4"><div><h3 class="font-bold">Multan</h3><p class="mt-1 text-sm text-[#8a95a3]">750+ captains</p></div><span class="rounded-full bg-[#dcfce7] px-3 py-1.5 text-xs font-bold text-[#16803b]">Live</span></li>
+            <li class="flex items-center justify-between gap-4 py-4"><div><h3 class="font-bold">Peshawar</h3><p class="mt-1 text-sm text-[#8a95a3]">Expanding next</p></div><span class="rounded-full bg-[#fff3d4] px-3 py-1.5 text-xs font-bold text-[#a66e00]">Coming soon</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="bg-[#f5f7fa]">
+        <div class="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-24">
+          <h2 class="text-center text-4xl font-extrabold tracking-[-.035em] md:text-5xl lg:text-[60px]">Pricing questions</h2>
+          <div class="mt-12 divide-y divide-[#dfe3e9] border-y border-[#dfe3e9]">
+            <details class="group py-6" open>
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-5 text-lg font-bold">
+                <span>How do I book a ride?</span>
+                <span class="text-xl transition group-open:rotate-180" aria-hidden="true">⌃</span>
+              </summary>
+              <p class="pt-5 text-base leading-7 text-[#748094]">Enter your pickup and drop-off, choose a ride type, and confirm. Your captain details appear instantly.</p>
+            </details>
+            <details class="group py-6">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-5 text-lg font-bold">
+                <span>Can I pay in cash?</span>
+                <span class="text-xl transition group-open:rotate-180" aria-hidden="true">⌃</span>
+              </summary>
+              <p class="pt-5 text-base leading-7 text-[#748094]">Yes. Payment options are shown when you book your ride.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-[#f3aa16]">
+        <div class="mx-auto flex max-w-[1800px] flex-col gap-6 px-5 py-12 md:flex-row md:items-center md:justify-between md:px-12 md:py-16">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-[-.03em] md:text-4xl">Ready to move with Raahi?</h2>
+            <p class="mt-3 text-base text-[#4f4b39]">Book a safe, reliable ride in just a few taps.</p>
+          </div>
+          <a class="inline-flex items-center justify-center gap-2 self-start rounded-xl bg-[#10213d] px-6 py-4 text-sm font-bold text-white transition hover:bg-[#203958] md:self-auto" href="rides.html">Book a ride <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#0d1d32] text-white">
+      <div class="mx-auto max-w-[1800px] px-5 py-12 md:px-12 md:py-16">
+        <div class="grid gap-10 border-b border-white/10 pb-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr]">
+          <div>
+            <a href="index.html" class="inline-flex items-center gap-3" aria-label="Raahi home">
+              <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-[#f3aa16]"><svg class="h-6 w-6 text-[#14243d]" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M10 7h8.5a4.5 4.5 0 0 1 0 9H13a4.5 4.5 0 0 0 0 9h9M10 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm16 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+              <span class="text-xl font-extrabold">Raahi</span>
+            </a>
+            <p class="mt-4 max-w-xs text-sm leading-6 text-white/65">Ride or rent, anywhere in Pakistan. Safe, simple and always there when you need us.</p>
+            <div class="mt-6 flex gap-3" aria-label="Social links">
+              <a class="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 text-lg hover:border-[#f3aa16]" href="mailto:hello@raahi.pk" aria-label="Email Raahi">@</a>
+              <a class="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 hover:border-[#f3aa16]" href="contact.html" aria-label="Contact Raahi"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 4a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.4Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+              <a class="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 hover:border-[#f3aa16]" href="contact.html" aria-label="Message Raahi"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg></a>
+            </div>
+          </div>
+          <div><h2 class="text-base font-bold text-[#f3aa16]">Company</h2><ul class="mt-5 space-y-4 text-sm text-white/70"><li><a href="about.html">About</a></li><li><a href="becomeacaptain.html">Careers</a></li><li><a href="about.html">Press</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+          <div><h2 class="text-base font-bold text-[#f3aa16]">Services</h2><ul class="mt-5 space-y-4 text-sm text-white/70"><li><a href="rides.html">Bike</a></li><li><a href="rides.html">Car</a></li><li><a href="rides.html">AC Car</a></li><li><a href="rentacar.html">Car Rental</a></li></ul></div>
+          <div><h2 class="text-base font-bold text-[#f3aa16]">Support</h2><ul class="mt-5 space-y-4 text-sm text-white/70"><li><a href="contact.html">Help center</a></li><li><a href="about.html">Safety</a></li><li><a href="contact.html">Terms</a></li><li><a href="contact.html">Privacy</a></li></ul></div>
+        </div>
+        <div class="flex flex-col gap-2 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between"><span>© 2026 Raahi. All rights reserved.</span><span>English　⌄</span></div>
+      </div>
+    </footer>
+  </body>
+</html>

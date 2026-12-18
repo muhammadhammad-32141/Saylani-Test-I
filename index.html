@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Book a ride across town or rent the perfect car for your next adventure with Raahi." />
+    <title>Raahi — Your city, your way</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-white font-sans text-[#17243b] antialiased">
+    <header class="sticky top-0 z-30 border-b border-[#e7e9ef] bg-white/95 backdrop-blur">
+      <div class="mx-auto flex h-[82px] max-w-[1800px] items-center justify-between gap-6 px-5 sm:px-8 lg:px-12">
+        <a href="index.html" class="flex shrink-0 items-center gap-3 text-2xl font-extrabold tracking-tight text-[#122848]" aria-label="Raahi home">
+          <span class="flex h-12 w-12 items-center justify-center rounded-[14px] bg-[#f3aa16]">
+            <svg class="h-8 w-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M10 9h11a4 4 0 0 1 0 8H11a4 4 0 0 0 0 8h11" stroke="#142640" stroke-width="3" stroke-linecap="round" />
+              <circle cx="10" cy="9" r="2" fill="#142640" />
+              <circle cx="22" cy="25" r="2" fill="#142640" />
+            </svg>
+          </span>
+          Raahi
+        </a>
+
+        <nav class="hidden items-center gap-5 text-sm font-bold text-[#4c586c] lg:flex xl:gap-8" aria-label="Main navigation">
+          <a class="transition hover:text-[#d28e00]" href="rides.html">Rides</a>
+          <a class="transition hover:text-[#d28e00]" href="rentacar.html">Rent a Car</a>
+          <a class="transition hover:text-[#d28e00]" href="pricing.html">Pricing</a>
+          <a class="whitespace-nowrap transition hover:text-[#d28e00]" href="becomeacaptain.html">Become a Captain</a>
+          <a class="transition hover:text-[#d28e00]" href="about.html">About</a>
+          <a class="transition hover:text-[#d28e00]" href="contact.html">Contact</a>
+        </nav>
+
+        <div class="hidden shrink-0 items-center gap-8 sm:flex">
+          <a class="font-bold text-[#122848] transition hover:text-[#d28e00]" href="login.html">Log in</a>
+          <a class="rounded-xl bg-[#f3aa16] px-7 py-3.5 font-bold text-[#122848] shadow-lg shadow-[#f3aa16]/15 transition hover:bg-[#e9a00c]" href="signup.html">Sign up</a>
+        </div>
+
+        <details class="relative lg:hidden">
+          <summary class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-xl border border-[#e3e7ed] text-xl" aria-label="Open navigation menu">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </summary>
+          <nav class="absolute right-0 top-14 z-40 w-64 rounded-2xl border border-[#e7e9ef] bg-white p-3 shadow-xl" aria-label="Mobile navigation">
+            <div class="grid gap-1 text-sm font-semibold">
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f6f7fa]" href="rides.html">Rides</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f6f7fa]" href="rentacar.html">Rent a Car</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f6f7fa]" href="pricing.html">Pricing</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f6f7fa]" href="becomeacaptain.html">Become a Captain</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f6f7fa]" href="about.html">About</a>
+              <a class="rounded-lg px-3 py-2.5 hover:bg-[#f6f7fa]" href="contact.html">Contact</a>
+              <div class="mt-2 flex gap-2 border-t border-[#e7e9ef] pt-3">
+                <a class="flex-1 rounded-xl border border-[#e7e9ef] py-2.5 text-center" href="login.html">Log in</a>
+                <a class="flex-1 rounded-xl bg-[#f3aa16] py-2.5 text-center" href="signup.html">Sign up</a>
+              </div>
+            </div>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <section class="relative isolate overflow-hidden bg-[#0b1830]">
+        <img
+          class="absolute inset-0 -z-20 h-full w-full object-cover object-[58%_center]"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1blbbwhaWyA-la4crVGx5pkT_837aXrNP3YL2SH5TcQ&s=10"
+          alt="A car travelling past the Badshahi Mosque in Lahore at sunset"
+        />
+        <div class="absolute inset-0 -z-10 bg-gradient-to-r from-[#08162d]/95 via-[#0b1830]/85 to-[#0b1830]/10"></div>
+        <div class="mx-auto grid min-h-[720px] max-w-[1800px] items-center gap-12 px-5 py-14 sm:px-8 md:min-h-[680px] lg:grid-cols-[minmax(0,1.08fr)_minmax(420px,.92fr)] lg:gap-16 lg:px-12 lg:py-16">
+          <div class="max-w-3xl text-white">
+            <p class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm font-bold text-white shadow-sm backdrop-blur">
+              <svg class="h-5 w-5 text-[#f3aa16]" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="m12 3 2.2 1.7 2.8-.1.9 2.7 2.3 1.6-.9 2.7.9 2.7-2.3 1.6-.9 2.7-2.8-.1L12 21l-2.2-1.7-2.8.1-.9-2.7-2.3-1.6.9-2.7-.9-2.7 2.3-1.6L7 5l2.8.1L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              Pakistan's trusted travel partner
+            </p>
+            <h1 class="mt-8 text-5xl font-extrabold leading-[.98] tracking-[-.045em] sm:text-7xl lg:text-[64px] xl:text-[88px]">
+              Every journey,<br />
+              <span class="text-[#f3aa16]">made simple.</span>
+            </h1>
+            <p class="mt-7 max-w-3xl text-lg leading-8 text-white/80 sm:text-xl">
+              Book a safe ride across town or rent the perfect car for your next adventure—all in one place.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a class="inline-flex items-center gap-4 rounded-xl bg-[#f3aa16] px-7 py-4 font-bold text-[#122848] shadow-lg shadow-[#f3aa16]/20 transition hover:bg-[#e9a00c]" href="rides.html">
+                Book a ride
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a class="rounded-xl border border-white/45 px-7 py-4 font-bold text-white transition hover:bg-white/10" href="rentacar.html">Rent a car</a>
+            </div>
+            <div class="mt-9 flex items-center gap-8">
+              <div class="border-l-2 border-[#f3aa16] pl-4">
+                <strong class="block text-3xl font-extrabold">2M+</strong>
+                <span class="text-sm text-white/70">rides completed</span>
+              </div>
+              <div class="border-l-2 border-[#f3aa16] pl-4">
+                <strong class="block text-3xl font-extrabold">4.8</strong>
+                <span class="text-sm text-white/70">average rating</span>
+              </div>
+            </div>
+          </div>
+
+          <section class="w-full rounded-[28px] bg-white p-6 shadow-2xl sm:p-8 lg:p-10" aria-labelledby="book-ride-heading">
+            <div class="mb-8 grid grid-cols-2 rounded-2xl bg-[#eef2f6] p-1.5 text-center text-base font-bold">
+              <span class="rounded-xl bg-white py-3.5 text-[#17243b] shadow-sm" aria-current="page">Ride</span>
+              <a class="rounded-xl py-3.5 text-[#697386] transition hover:text-[#17243b]" href="rentacar.html">Rent a car</a>
+            </div>
+            <h2 id="book-ride-heading" class="mb-6 text-2xl font-bold tracking-tight text-[#17243b] sm:text-[28px]">Where are you going?</h2>
+            <form id="ride-search-form" class="grid gap-5">
+              <label class="grid gap-2 text-sm font-bold text-[#35445c]" for="pickup-location">
+                Pickup
+                <input id="pickup-location" class="h-[58px] w-full rounded-xl border border-[#dfe4eb] bg-white px-5 text-base font-normal text-[#17243b] outline-none placeholder:text-[#929baa] focus:border-[#e6a51a] focus:ring-4 focus:ring-[#f3aa16]/15" name="pickup" placeholder="Enter pickup location" autocomplete="street-address" required />
+              </label>
+              <label class="grid gap-2 text-sm font-bold text-[#35445c]" for="dropoff-location">
+                Drop-off
+                <input id="dropoff-location" class="h-[58px] w-full rounded-xl border border-[#dfe4eb] bg-white px-5 text-base font-normal text-[#17243b] outline-none placeholder:text-[#929baa] focus:border-[#e6a51a] focus:ring-4 focus:ring-[#f3aa16]/15" name="dropoff" placeholder="Where to?" required />
+              </label>
+              <label class="grid gap-2 text-sm font-bold text-[#35445c]" for="ride-type">
+                Ride type
+                <select id="ride-type" class="h-[58px] w-full rounded-xl border border-[#dfe4eb] bg-white px-5 text-base font-normal text-[#17243b] outline-none focus:border-[#e6a51a] focus:ring-4 focus:ring-[#f3aa16]/15" name="ride-type" required>
+                  <option value="" selected disabled>Select ride type</option>
+                  <option>Bike</option>
+                  <option>Car</option>
+                  <option>AC Car</option>
+                  <option>Rickshaw</option>
+                </select>
+              </label>
+              <button class="mt-1 flex h-[64px] items-center justify-center gap-4 rounded-xl bg-[#f3aa16] text-lg font-bold text-[#122848] shadow-lg shadow-[#f3aa16]/15 transition hover:bg-[#e9a00c] focus:outline-none focus:ring-4 focus:ring-[#f3aa16]/30" type="submit">
+                Find a ride
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <p id="ride-search-status" class="hidden rounded-lg bg-[#fff7e6] px-4 py-3 text-center text-sm text-[#72520f]" role="status" aria-live="polite"></p>
+            </form>
+          </section>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-[1800px] px-5 py-16 sm:px-8 md:py-24 lg:px-12">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div>
+            <p class="text-sm font-extrabold tracking-[.15em] text-[#c88908]">MOVE YOUR WAY</p>
+            <h2 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">A ride for every moment</h2>
+          </div>
+          <p class="max-w-2xl text-lg leading-8 text-[#68758a]">Affordable everyday options, professional captains and clear prices before you book.</p>
+        </div>
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+          <a class="group rounded-[26px] border border-[#e3e7ed] bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl" href="rides.html">
+            <span class="flex h-20 w-20 items-center justify-center rounded-[22px] bg-[#fff5dd] text-[#17243b]">
+              <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="10" cy="28" r="5" stroke="currentColor" stroke-width="2.5" /><circle cx="30" cy="28" r="5" stroke="currentColor" stroke-width="2.5" /><path d="m10 28 8-13 7 13h-9l7-9h6m-14-4h5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="20" cy="8" r="2" fill="currentColor" /></svg>
+            </span>
+            <h3 class="mt-8 text-2xl font-bold">Bike</h3>
+            <p class="mt-2 text-base text-[#68758a]">1 passenger</p>
+            <p class="mt-7 font-bold text-[#b77d0b] group-hover:text-[#8d5d00]">Explore rides <span aria-hidden="true">→</span></p>
+          </a>
+          <a class="group rounded-[26px] border border-[#e3e7ed] bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl" href="rides.html">
+            <span class="flex h-20 w-20 items-center justify-center rounded-[22px] bg-[#eaf1fb] text-[#17243b]">
+              <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M7 25v-7l3-7h17l5 7v7h-3M7 25h5m5 0h8m7 0h2v-7h-4l-5-7m-18 7h17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="15" cy="26" r="4" fill="white" stroke="currentColor" stroke-width="2.5" /><circle cx="29" cy="26" r="4" fill="white" stroke="currentColor" stroke-width="2.5" /></svg>
+            </span>
+            <h3 class="mt-8 text-2xl font-bold">Car</h3>
+            <p class="mt-2 text-base text-[#68758a]">4 passengers</p>
+            <p class="mt-7 font-bold text-[#b77d0b] group-hover:text-[#8d5d00]">Explore rides <span aria-hidden="true">→</span></p>
+          </a>
+          <a class="group rounded-[26px] border border-[#e3e7ed] bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl" href="rides.html">
+            <span class="flex h-20 w-20 items-center justify-center rounded-[22px] bg-[#e7f7f2] text-[#17243b]">
+              <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 12h24v13H8zM13 25v4m14-4v4M13 8v4m7-4v4m7-4v4m-10 5v4m5-4v4m5-4v4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M18 29c0 3-2 3-2 5m7-5c0 3-2 3-2 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" /></svg>
+            </span>
+            <h3 class="mt-8 text-2xl font-bold">AC Car</h3>
+            <p class="mt-2 text-base text-[#68758a]">4 passengers</p>
+            <p class="mt-7 font-bold text-[#b77d0b] group-hover:text-[#8d5d00]">Explore rides <span aria-hidden="true">→</span></p>
+          </a>
+          <a class="group rounded-[26px] border border-[#e3e7ed] bg-white p-7 transition hover:-translate-y-1 hover:shadow-xl" href="rides.html">
+            <span class="flex h-20 w-20 items-center justify-center rounded-[22px] bg-[#f4eafb] text-[#17243b]">
+              <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M8 25a12 12 0 1 1 24 0v5h-7v-8h7M8 25v5h7v-8H8m12-9v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /><circle cx="20" cy="21" r="2" fill="currentColor" /></svg>
+            </span>
+            <h3 class="mt-8 text-2xl font-bold">Rickshaw</h3>
+            <p class="mt-2 text-base text-[#68758a]">3 passengers</p>
+            <p class="mt-7 font-bold text-[#b77d0b] group-hover:text-[#8d5d00]">Explore rides <span aria-hidden="true">→</span></p>
+          </a>
+        </div>
+      </section>
+
+      <section class="bg-[#f5f7fa]">
+        <div class="mx-auto max-w-[1800px] px-5 py-16 sm:px-8 md:py-24 lg:px-12">
+          <div class="text-center">
+            <p class="text-sm font-extrabold tracking-[.15em] text-[#c88908]">SIMPLE BY DESIGN</p>
+            <h2 class="mx-auto mt-4 max-w-4xl text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">From here to there in three steps</h2>
+          </div>
+          <div class="mt-12 grid gap-5 md:grid-cols-3">
+            <article class="rounded-[26px] border border-[#e0e5ec] bg-white p-8 md:p-12">
+              <p class="text-xl font-extrabold text-[#c88908]">01</p>
+              <h3 class="mt-16 text-2xl font-bold">Tell us where</h3>
+              <p class="mt-4 text-lg text-[#68758a]">Set your pickup and destination.</p>
+            </article>
+            <article class="rounded-[26px] border border-[#e0e5ec] bg-white p-8 md:p-12">
+              <p class="text-xl font-extrabold text-[#c88908]">02</p>
+              <h3 class="mt-16 text-2xl font-bold">Choose your ride</h3>
+              <p class="mt-4 text-lg text-[#68758a]">See options and upfront fares.</p>
+            </article>
+            <article class="rounded-[26px] border border-[#e0e5ec] bg-white p-8 md:p-12">
+              <p class="text-xl font-extrabold text-[#c88908]">03</p>
+              <h3 class="mt-16 text-2xl font-bold">Ride with confidence</h3>
+              <p class="mt-4 text-lg text-[#68758a]">Track, share and pay your way.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-[1800px] px-5 py-16 sm:px-8 md:py-24 lg:px-12">
+        <div class="flex flex-col justify-between gap-8 md:flex-row md:items-end">
+          <div>
+            <p class="text-sm font-extrabold tracking-[.15em] text-[#c88908]">EXPLORE MORE</p>
+            <h2 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">Popular rentals in Lahore</h2>
+            <p class="mt-5 text-lg leading-8 text-[#68758a]">Well-maintained cars for workdays, weekends and everything between.</p>
+          </div>
+          <a class="inline-flex items-center gap-4 self-start rounded-xl border border-[#d8dee8] px-6 py-4 font-bold transition hover:border-[#c88908] md:self-auto" href="rentacar.html">
+            View all cars
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </div>
+
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+          <article class="overflow-hidden rounded-[26px] border border-[#e3e7ed] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative">
+              <img class="h-64 w-full object-cover" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85" alt="Blue compact hatchback available to rent" loading="lazy" />
+              <span class="absolute left-4 top-4 rounded-full bg-[#f3aa16] px-4 py-2 text-sm font-bold text-[#17243b]">Hatchback</span>
+              <button class="favorite-toggle absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-full bg-white text-3xl text-[#17243b] shadow-md transition hover:text-rose-600" type="button" aria-label="Add Suzuki Alto to favorites" aria-pressed="false" data-car="Suzuki Alto"><span aria-hidden="true">♡</span></button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Suzuki Alto</h3><span class="font-bold text-[#bf850c]">★ 4.7</span></div>
+              <p class="mt-2 text-sm text-[#929baa]">or similar</p>
+              <div class="mt-5 flex flex-wrap gap-4 border-y border-[#e7e9ef] py-4 text-sm text-[#68758a]"><span>♙ 5</span><span>◉ Auto</span><span>▣ Petrol</span></div>
+              <div class="mt-5 flex items-center justify-between gap-3">
+                <p><strong class="block text-2xl font-extrabold">Rs. 4,500</strong><span class="mt-1 block text-sm text-[#929baa]">/ day</span></p>
+                <a class="rounded-xl bg-[#f3aa16] px-5 py-3.5 font-bold text-[#17243b] transition hover:bg-[#e9a00c]" href="rentacar.html">View car</a>
+              </div>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-[26px] border border-[#e3e7ed] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative">
+              <img class="h-64 w-full object-cover" src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=900&q=85" alt="Red sedan available to rent" loading="lazy" />
+              <span class="absolute left-4 top-4 rounded-full bg-[#f3aa16] px-4 py-2 text-sm font-bold text-[#17243b]">Sedan</span>
+              <button class="favorite-toggle absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-full bg-white text-3xl text-[#17243b] shadow-md transition hover:text-rose-600" type="button" aria-label="Add Honda City to favorites" aria-pressed="false" data-car="Honda City"><span aria-hidden="true">♡</span></button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Honda City</h3><span class="font-bold text-[#bf850c]">★ 4.9</span></div>
+              <p class="mt-2 text-sm text-[#929baa]">or similar</p>
+              <div class="mt-5 flex flex-wrap gap-4 border-y border-[#e7e9ef] py-4 text-sm text-[#68758a]"><span>♙ 5</span><span>◉ Auto</span><span>▣ Petrol</span></div>
+              <div class="mt-5 flex items-center justify-between gap-3">
+                <p><strong class="block text-2xl font-extrabold">Rs. 8,500</strong><span class="mt-1 block text-sm text-[#929baa]">/ day</span></p>
+                <a class="rounded-xl bg-[#f3aa16] px-5 py-3.5 font-bold text-[#17243b] transition hover:bg-[#e9a00c]" href="rentacar.html">View car</a>
+              </div>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-[26px] border border-[#e3e7ed] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative">
+              <img class="h-64 w-full object-cover" src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=900&q=85" alt="Red sports car available to rent" loading="lazy" />
+              <span class="absolute left-4 top-4 rounded-full bg-[#f3aa16] px-4 py-2 text-sm font-bold text-[#17243b]">Popular</span>
+              <button class="favorite-toggle absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-full bg-white text-3xl text-[#17243b] shadow-md transition hover:text-rose-600" type="button" aria-label="Add Toyota Corolla to favorites" aria-pressed="false" data-car="Toyota Corolla"><span aria-hidden="true">♡</span></button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Toyota Corolla</h3><span class="font-bold text-[#bf850c]">★ 4.8</span></div>
+              <p class="mt-2 text-sm text-[#929baa]">or similar</p>
+              <div class="mt-5 flex flex-wrap gap-4 border-y border-[#e7e9ef] py-4 text-sm text-[#68758a]"><span>♙ 5</span><span>◉ Auto</span><span>▣ Petrol</span></div>
+              <div class="mt-5 flex items-center justify-between gap-3">
+                <p><strong class="block text-2xl font-extrabold">Rs. 12,500</strong><span class="mt-1 block text-sm text-[#929baa]">/ day</span></p>
+                <a class="rounded-xl bg-[#f3aa16] px-5 py-3.5 font-bold text-[#17243b] transition hover:bg-[#e9a00c]" href="rentacar.html">View car</a>
+              </div>
+            </div>
+          </article>
+          <article class="overflow-hidden rounded-[26px] border border-[#e3e7ed] bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative">
+              <img class="h-64 w-full object-cover" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=85" alt="White passenger van in a mountain landscape" loading="lazy" />
+              <span class="absolute left-4 top-4 rounded-full bg-[#f3aa16] px-4 py-2 text-sm font-bold text-[#17243b]">Van</span>
+              <button class="favorite-toggle absolute right-4 top-4 flex h-12 w-12 items-center justify-center rounded-full bg-white text-3xl text-[#17243b] shadow-md transition hover:text-rose-600" type="button" aria-label="Add Toyota Hiace to favorites" aria-pressed="false" data-car="Toyota Hiace"><span aria-hidden="true">♡</span></button>
+            </div>
+            <div class="p-6">
+              <div class="flex items-start justify-between gap-3"><h3 class="text-xl font-bold">Toyota Hiace</h3><span class="font-bold text-[#bf850c]">★ 4.8</span></div>
+              <p class="mt-2 text-sm text-[#929baa]">or similar</p>
+              <div class="mt-5 flex flex-wrap gap-4 border-y border-[#e7e9ef] py-4 text-sm text-[#68758a]"><span>♙ 5</span><span>◉ Auto</span><span>▣ Petrol</span></div>
+              <div class="mt-5 flex items-center justify-between gap-3">
+                <p><strong class="block text-2xl font-extrabold">Rs. 18,000</strong><span class="mt-1 block text-sm text-[#929baa]">/ day</span></p>
+                <a class="rounded-xl bg-[#f3aa16] px-5 py-3.5 font-bold text-[#17243b] transition hover:bg-[#e9a00c]" href="rentacar.html">View car</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="bg-[#12223f] text-white">
+        <div class="mx-auto max-w-[1800px] px-5 py-16 sm:px-8 md:py-24 lg:px-12">
+          <div class="text-center">
+            <p class="text-sm font-extrabold tracking-[.15em] text-[#f3aa16]">TRAVEL WITH PEACE OF MIND</p>
+            <h2 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">Built around your peace of mind</h2>
+          </div>
+          <div class="mt-12 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            <article class="rounded-[26px] border border-white/15 bg-white/[.06] p-8">
+              <svg class="h-11 w-11 text-[#f3aa16]" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 4 32 9v9c0 8-5.3 14.5-12 18-6.7-3.5-12-10-12-18V9l12-5Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" /><path d="m14 20 4 4 8-9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <h3 class="mt-7 text-2xl font-bold">Verified captains</h3>
+              <p class="mt-3 leading-7 text-white/70">Identity and vehicle checks for every captain.</p>
+            </article>
+            <article class="rounded-[26px] border border-white/15 bg-white/[.06] p-8">
+              <svg class="h-11 w-11 text-[#f3aa16]" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="15" stroke="currentColor" stroke-width="2.5" /><path d="M25 13h-7a4 4 0 0 0 0 8h4a4 4 0 0 1 0 8h-8m6-19v20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" /></svg>
+              <h3 class="mt-7 text-2xl font-bold">Clear, fixed fares</h3>
+              <p class="mt-3 leading-7 text-white/70">Know the price before you start your ride.</p>
+            </article>
+            <article class="rounded-[26px] border border-white/15 bg-white/[.06] p-8">
+              <svg class="h-11 w-11 text-[#f3aa16]" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M9 22v-3a11 11 0 0 1 22 0v3M9 22h5v9H9v-9Zm22 0h-5v9h5v-9ZM26 32a6 6 0 0 1-6 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              <h3 class="mt-7 text-2xl font-bold">Here, 24/7</h3>
+              <p class="mt-3 leading-7 text-white/70">Real people ready to help at any hour.</p>
+            </article>
+            <article class="rounded-[26px] border border-white/15 bg-white/[.06] p-8">
+              <svg class="h-11 w-11 text-[#f3aa16]" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="5" y="9" width="30" height="22" rx="3" stroke="currentColor" stroke-width="2.5" /><path d="M5 16h30m-23 8h7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" /></svg>
+              <h3 class="mt-7 text-2xl font-bold">Pay your way</h3>
+              <p class="mt-3 leading-7 text-white/70">Cash, card, Easypaisa or JazzCash.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="overflow-hidden bg-[#fffaf2]">
+        <div class="mx-auto grid max-w-[1800px] items-center gap-14 px-5 py-16 sm:px-8 md:grid-cols-2 md:py-24 lg:px-12">
+          <div class="flex justify-center md:justify-start">
+            <div class="relative w-[280px] rotate-[-5deg] rounded-[42px] border-[10px] border-[#12223f] bg-white p-3 shadow-2xl sm:w-[330px]">
+              <div class="overflow-hidden rounded-[30px] bg-[#f7f8fb]">
+                <div class="flex items-center justify-between bg-white px-5 py-4">
+                  <span class="flex items-center gap-2 font-extrabold text-[#122848]"><span class="flex h-7 w-7 items-center justify-center rounded-lg bg-[#f3aa16] text-xs">R</span>Raahi</span>
+                  <span class="text-xs font-semibold text-[#68758a]">9:41</span>
+                </div>
+                <div class="p-4">
+                  <div class="flex h-48 items-center justify-center rounded-2xl bg-[linear-gradient(145deg,#eaf1fb_25%,#dce8f8_25%,#dce8f8_27%,#eaf1fb_27%,#eaf1fb_50%,#dce8f8_50%,#dce8f8_52%,#eaf1fb_52%)]">
+                    <svg class="h-20 w-20 text-[#12223f]" viewBox="0 0 80 80" fill="none" aria-hidden="true"><path d="M15 52h50l-5-17H25l-10 17Zm0 0v11h8m42-11v11h-8M29 63h22" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><circle cx="27" cy="55" r="5" fill="#f3aa16" /><circle cx="53" cy="55" r="5" fill="#f3aa16" /></svg>
+                  </div>
+                  <div class="-mt-2 rounded-2xl bg-white p-4 shadow-lg">
+                    <p class="text-sm text-[#68758a]">Your captain is arriving</p>
+                    <p class="mt-1 font-bold text-[#122848]">2 min away</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <p class="text-sm font-extrabold tracking-[.15em] text-[#c88908]">RAAHI IN YOUR POCKET</p>
+            <h2 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">Wherever you're going, we're ready.</h2>
+            <p class="mt-5 max-w-xl text-lg leading-8 text-[#68758a]">Book a ride or rent a car with our simple app.</p>
+            <div class="mt-8 flex flex-wrap gap-4">
+              <a class="flex min-w-[205px] items-center gap-4 rounded-xl bg-[#12223f] px-5 py-4 text-white transition hover:bg-[#1a3157]" href="rides.html">
+                <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm3 17h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+                <span class="text-left"><span class="block text-xs text-white/75">Download on the</span><strong>App Store</strong></span>
+              </a>
+              <a class="flex min-w-[205px] items-center gap-4 rounded-xl bg-[#12223f] px-5 py-4 text-white transition hover:bg-[#1a3157]" href="rides.html">
+                <svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 3 14 9L5 21V3Zm0 0 9 9m-9 9 9-9" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></svg>
+                <span class="text-left"><span class="block text-xs text-white/75">Get it on</span><strong>Google Play</strong></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-[#f5f7fa]">
+        <div class="mx-auto max-w-[1800px] px-5 py-16 sm:px-8 md:py-24 lg:px-12">
+          <div class="text-center">
+            <p class="text-sm font-extrabold tracking-[.15em] text-[#c88908]">GOOD WORDS, GOOD JOURNEYS</p>
+            <h2 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">Loved by riders across Pakistan</h2>
+          </div>
+          <div class="mt-12 grid gap-5 md:grid-cols-3">
+            <article class="rounded-[24px] border border-[#e3e7ed] bg-white p-7">
+              <p class="text-xl tracking-widest text-[#e2a118]" aria-label="5 out of 5 stars">★★★★★</p>
+              <blockquote class="mt-5 text-lg leading-8 text-[#4c586c]">“The upfront fare and live tracking make my daily commute completely stress-free.”</blockquote>
+              <div class="mt-7 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-[#eaf1fb] font-bold text-[#122848]">A</span><div><p class="font-bold">Ayesha Khan</p><p class="text-sm text-[#929baa]">Lahore</p></div></div>
+            </article>
+            <article class="rounded-[24px] border border-[#e3e7ed] bg-white p-7">
+              <p class="text-xl tracking-widest text-[#e2a118]" aria-label="5 out of 5 stars">★★★★★</p>
+              <blockquote class="mt-5 text-lg leading-8 text-[#4c586c]">“I rented a clean Corolla for our family trip. Smooth booking from start to finish.”</blockquote>
+              <div class="mt-7 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-[#e7f7f2] font-bold text-[#122848]">H</span><div><p class="font-bold">Hamza Ali</p><p class="text-sm text-[#929baa]">Karachi</p></div></div>
+            </article>
+            <article class="rounded-[24px] border border-[#e3e7ed] bg-white p-7">
+              <p class="text-xl tracking-widest text-[#e2a118]" aria-label="5 out of 5 stars">★★★★★</p>
+              <blockquote class="mt-5 text-lg leading-8 text-[#4c586c]">“My captain was courteous, on time and the car was immaculately kept.”</blockquote>
+              <div class="mt-7 flex items-center gap-3"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-[#f4eafb] font-bold text-[#122848]">S</span><div><p class="font-bold">Sara Ahmed</p><p class="text-sm text-[#929baa]">Islamabad</p></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-[#f3aa16]">
+        <div class="mx-auto flex max-w-[1800px] flex-col gap-8 px-5 py-12 sm:px-8 md:flex-row md:items-center md:justify-between md:py-16 lg:px-12">
+          <div>
+            <h2 class="text-4xl font-extrabold leading-tight tracking-tight text-[#12223f] md:text-6xl">Drive with Raahi. Earn on your schedule.</h2>
+            <p class="mt-4 text-lg text-[#35445c]">Join thousands of captains building a better future.</p>
+          </div>
+          <a class="inline-flex shrink-0 items-center gap-4 self-start rounded-xl bg-[#12223f] px-7 py-4 font-bold text-white transition hover:bg-[#1a3157] md:self-auto" href="becomeacaptain.html">
+            Become a captain
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#0d1b32] text-white">
+      <div class="mx-auto max-w-[1800px] px-5 py-14 sm:px-8 lg:px-12">
+        <div class="grid gap-10 border-b border-white/10 pb-10 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+          <div>
+            <a class="inline-flex flex-col items-start gap-1 font-extrabold" href="index.html" aria-label="Raahi home">
+              <span class="flex h-14 w-14 items-center justify-center rounded-[14px] bg-[#f3aa16]">
+                <svg class="h-9 w-9" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M10 9h11a4 4 0 0 1 0 8H11a4 4 0 0 0 0 8h11" stroke="#142640" stroke-width="3" stroke-linecap="round" /><circle cx="10" cy="9" r="2" fill="#142640" /><circle cx="22" cy="25" r="2" fill="#142640" /></svg>
+              </span>
+              <span class="text-lg">Raahi</span>
+            </a>
+            <p class="mt-6 max-w-md text-lg leading-8 text-white/65">Ride or rent, anywhere in Pakistan. Safe, simple and always there when you need us.</p>
+            <div class="mt-7 flex gap-3">
+              <a class="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 text-lg font-bold transition hover:border-[#f3aa16] hover:text-[#f3aa16]" href="contact.html" aria-label="Email Raahi">@</a>
+              <a class="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 transition hover:border-[#f3aa16] hover:text-[#f3aa16]" href="contact.html" aria-label="Message Raahi">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-8 7.5 8.5 8.5 0 0 1-3.5-.8L4 20l1.2-3.4A7.2 7.2 0 0 1 4 12c0-4.1 3.6-7.5 8-7.5s8 3.1 8 7Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+              <a class="flex h-12 w-12 items-center justify-center rounded-full border border-white/20 transition hover:border-[#f3aa16] hover:text-[#f3aa16]" href="contact.html" aria-label="Contact Raahi">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m21 3-7.2 18-3.4-7.4L3 10.2 21 3Zm0 0-10.6 10.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h2 class="font-bold text-[#f3aa16]">Company</h2>
+            <ul class="mt-5 space-y-4 text-white/70">
+              <li><a class="hover:text-white" href="about.html">About</a></li>
+              <li><a class="hover:text-white" href="becomeacaptain.html">Careers</a></li>
+              <li><a class="hover:text-white" href="contact.html">Press</a></li>
+              <li><a class="hover:text-white" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-bold text-[#f3aa16]">Services</h2>
+            <ul class="mt-5 space-y-4 text-white/70">
+              <li><a class="hover:text-white" href="rides.html">Bike</a></li>
+              <li><a class="hover:text-white" href="rides.html">Car</a></li>
+              <li><a class="hover:text-white" href="rides.html">AC Car</a></li>
+              <li><a class="hover:text-white" href="rentacar.html">Car Rental</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-bold text-[#f3aa16]">Support</h2>
+            <ul class="mt-5 space-y-4 text-white/70">
+              <li><a class="hover:text-white" href="contact.html">Help center</a></li>
+              <li><a class="hover:text-white" href="about.html">Safety</a></li>
+              <li><a class="hover:text-white" href="contact.html">Terms</a></li>
+              <li><a class="hover:text-white" href="contact.html">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 pt-7 text-sm text-white/55 sm:flex-row sm:items-center sm:justify-between">
+          <p>© 2026 Raahi. All rights reserved.</p>
+          <label class="flex items-center gap-3">
+            <span class="sr-only">Language</span>
+            <select class="cursor-pointer bg-transparent text-white/70 outline-none" aria-label="Select language">
+              <option class="text-[#17243b]">English</option>
+              <option class="text-[#17243b]">اردو</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const rideSearchForm = document.getElementById("ride-search-form");
+      const rideSearchStatus = document.getElementById("ride-search-status");
+
+      rideSearchForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        rideSearchStatus.textContent = "Booking is a preview and isn't connected yet.";
+        rideSearchStatus.classList.remove("hidden");
+      });
+
+      document.querySelectorAll(".favorite-toggle").forEach((button) => {
+        button.addEventListener("click", () => {
+          const isFavorite = button.getAttribute("aria-pressed") === "true";
+          button.setAttribute("aria-pressed", String(!isFavorite));
+          button.setAttribute("aria-label", isFavorite ? `Add ${button.dataset.car} to favorites` : `Remove ${button.dataset.car} from favorites`);
+          button.querySelector("span").textContent = isFavorite ? "♡" : "♥";
+          button.classList.toggle("text-rose-600", !isFavorite);
+        });
+      });
+    </script>
+  </body>
+</html>

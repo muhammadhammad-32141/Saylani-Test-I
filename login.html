@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Log in to your Raahi account." />
+    <title>Log in — Raahi</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-white font-sans text-[#17243b] antialiased">
+    <main class="grid min-h-screen md:grid-cols-2">
+      <section class="relative hidden min-h-screen overflow-hidden bg-[#10213a] md:block" aria-label="Raahi rider story">
+        <img
+          class="absolute inset-0 h-full w-full object-cover"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1blbbwhaWyA-la4crVGx5pkT_837aXrNP3YL2SH5TcQ&s=10"
+          alt="A car travelling past the Badshahi Mosque in Lahore at sunset"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-[#101d32]/55 via-[#101d32]/25 to-[#081326]/95"></div>
+
+        <a href="index.html" class="absolute left-10 top-10 flex items-center gap-3 text-3xl font-extrabold tracking-tight text-white lg:left-[72px] lg:top-[72px]">
+          <span class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#f3aa16] shadow-lg">
+            <svg class="h-8 w-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M10 9h11a4 4 0 0 1 0 8H11a4 4 0 0 0 0 8h11" stroke="#142640" stroke-width="3" stroke-linecap="round" />
+              <circle cx="10" cy="9" r="2" fill="#142640" />
+              <circle cx="22" cy="25" r="2" fill="#142640" />
+            </svg>
+          </span>
+          Raahi
+        </a>
+
+        <div class="absolute bottom-12 left-10 max-w-2xl text-white lg:bottom-[72px] lg:left-[72px]">
+          <p class="mb-5 text-2xl tracking-[.12em] text-[#f3aa16]" aria-label="5 out of 5 stars">★★★★★</p>
+          <blockquote class="text-3xl font-bold leading-tight tracking-tight lg:text-[38px]">
+            “Raahi makes getting around Lahore feel easy, safe and dependable.”
+          </blockquote>
+          <p class="mt-7 text-lg font-medium text-white/70">— Hira, Raahi rider</p>
+        </div>
+      </section>
+
+      <section class="flex min-h-screen items-center justify-center px-6 py-10 sm:px-10 lg:px-16">
+        <div class="w-full max-w-[645px]">
+          <a href="index.html" class="inline-flex items-center gap-2 text-sm font-medium text-[#68758a] transition hover:text-[#17243b]">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M19 12H5m0 0 7 7m-7-7 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            Back to home
+          </a>
+
+          <div class="mt-8">
+            <p class="text-sm font-extrabold tracking-[.14em] text-[#d99508]">WELCOME TO RAAHI</p>
+            <h1 class="mt-4 text-4xl font-extrabold leading-tight tracking-tight text-[#122848] sm:text-[40px]">
+              Good to see you again
+            </h1>
+            <p class="mt-3 text-base text-[#68758a]">Log in to manage your rides and rentals.</p>
+          </div>
+
+          <div class="mt-8 flex h-[68px] rounded-2xl bg-[#eef2f6] p-1.5" aria-label="Account options">
+            <span class="flex flex-1 items-center justify-center rounded-xl bg-white text-base font-bold text-[#17243b] shadow-sm" aria-current="page">Log in</span>
+            <a href="signup.html" class="flex flex-1 items-center justify-center rounded-xl text-base font-bold text-[#68758a] transition hover:text-[#17243b]">Sign up</a>
+          </div>
+
+          <form id="login-form" class="mt-8 grid gap-5">
+            <label class="grid gap-2 text-sm font-semibold text-[#35445c]" for="login-identity">
+              Phone or email
+              <input
+                id="login-identity"
+                class="h-14 w-full rounded-xl border border-[#dfe4eb] bg-white px-5 text-base font-normal text-[#17243b] outline-none transition placeholder:text-[#929baa] focus:border-[#e6a51a] focus:ring-4 focus:ring-[#f3aa16]/15"
+                type="text"
+                name="identity"
+                autocomplete="username"
+                placeholder="+92 300 0000000"
+                required
+              />
+            </label>
+
+            <label class="grid gap-2 text-sm font-semibold text-[#35445c]" for="login-password">
+              Password
+              <span class="relative block">
+                <input
+                  id="login-password"
+                  class="h-14 w-full rounded-xl border border-[#dfe4eb] bg-white px-5 pr-20 text-base font-normal text-[#17243b] outline-none transition placeholder:text-[#929baa] focus:border-[#e6a51a] focus:ring-4 focus:ring-[#f3aa16]/15"
+                  type="password"
+                  name="password"
+                  autocomplete="current-password"
+                  placeholder="At least 8 characters"
+                  minlength="8"
+                  aria-label="Password"
+                  required
+                />
+                <button id="toggle-password" class="absolute inset-y-0 right-5 text-sm font-bold text-[#b77d0b] hover:text-[#8d5d00]" type="button" aria-controls="login-password" aria-pressed="false">Show</button>
+              </span>
+            </label>
+
+            <div class="flex items-center justify-between gap-4 text-sm">
+              <label class="flex cursor-pointer items-center gap-3 text-[#68758a]">
+                <input class="h-5 w-5 rounded border-[#cbd3df] accent-[#f3aa16] focus:ring-[#f3aa16]" type="checkbox" name="remember" />
+                Remember me
+              </label>
+              <a class="font-bold text-[#b77d0b] transition hover:text-[#8d5d00]" href="contact.html?topic=password">Forgot password?</a>
+            </div>
+
+            <button class="mt-1 flex h-[64px] w-full items-center justify-center gap-4 rounded-xl bg-[#f3aa16] text-lg font-bold text-[#122848] shadow-lg shadow-[#f3aa16]/15 transition hover:bg-[#e9a00c] focus:outline-none focus:ring-4 focus:ring-[#f3aa16]/30" type="submit">
+              Log in
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m0 0-7-7m7 7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <p id="login-status" class="hidden rounded-lg bg-[#fff7e6] px-4 py-3 text-sm text-[#72520f]" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="my-8 flex items-center gap-4 text-sm text-[#68758a]">
+            <span class="h-px flex-1 bg-[#dfe4eb]"></span>
+            <span>or continue with</span>
+            <span class="h-px flex-1 bg-[#dfe4eb]"></span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <button class="flex h-[56px] items-center justify-center gap-3 rounded-xl border border-[#cfd6e0] text-base font-semibold text-[#35445c] transition hover:bg-[#f8f9fb]" type="button" data-demo-provider="Google">
+              <span class="text-xl font-extrabold text-[#4285f4]" aria-hidden="true">G</span>
+              Google
+            </button>
+            <button class="flex h-[56px] items-center justify-center gap-3 rounded-xl border border-[#cfd6e0] text-base font-semibold text-[#35445c] transition hover:bg-[#f8f9fb]" type="button" data-demo-provider="Apple">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.37 12.32c.02 2.12 1.86 2.82 1.88 2.83-.02.05-.29 1-.97 1.98-.58.84-1.19 1.68-2.14 1.7-.93.02-1.23-.55-2.3-.55-1.06 0-1.4.53-2.28.57-.92.04-1.62-.91-2.2-1.75-1.2-1.73-2.11-4.9-.88-7.03.61-1.06 1.7-1.73 2.88-1.75.9-.02 1.75.61 2.3.61.55 0 1.58-.76 2.67-.65.46.02 1.76.18 2.6 1.4-.07.04-1.55.9-1.54 2.64M14.62 6.7c.48-.58.8-1.38.71-2.18-.69.03-1.52.46-2.02 1.04-.44.51-.83 1.32-.72 2.1.77.06 1.55-.39 2.03-.96" />
+              </svg>
+              Apple
+            </button>
+          </div>
+
+          <p class="mt-8 text-center text-base text-[#68758a]">
+            Need help?
+            <a class="font-bold text-[#b77d0b] transition hover:text-[#8d5d00]" href="contact.html">Contact support</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const password = document.getElementById("login-password");
+      const togglePassword = document.getElementById("toggle-password");
+      const loginForm = document.getElementById("login-form");
+      const loginStatus = document.getElementById("login-status");
+
+      togglePassword.addEventListener("click", () => {
+        const isVisible = password.type === "text";
+        password.type = isVisible ? "password" : "text";
+        togglePassword.textContent = isVisible ? "Show" : "Hide";
+        togglePassword.setAttribute("aria-pressed", String(!isVisible));
+      });
+
+      loginForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        loginStatus.textContent = "This preview isn't connected to authentication yet.";
+        loginStatus.classList.remove("hidden");
+      });
+
+      document.querySelectorAll("[data-demo-provider]").forEach((button) => {
+        button.addEventListener("click", () => {
+          loginStatus.textContent = `${button.dataset.demoProvider} sign-in isn't connected in this preview.`;
+          loginStatus.classList.remove("hidden");
+        });
+      });
+    </script>
+  </body>
+</html>
